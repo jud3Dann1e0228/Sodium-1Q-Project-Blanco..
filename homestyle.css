@@ -1,0 +1,79 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 1px;
+    background-image: url(https://img.freepik.com/premium-photo/dark-abstract-minimal-soft-color-gradient-background_558873-75570.jpg?semt=ais_incoming&w=740&q=80);
+    background-repeat: no-repeat;
+    background-position: auto;
+    background-size: cover ;
+}
+
+a {
+    color:black;
+    text-decoration: none;
+}
+
+.header {
+    background-color: rgb(235, 124, 152);
+    padding: 15px;
+    display: flex;
+}
+    
+.header img {
+    width: 100px;
+    height: 60px;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 60px;
+    font-size: 50px;
+        
+}
+
+.learnmore_button {
+    background-color: rgb(240, 102, 123);
+    text-emphasis-color: bisque;
+    color: bisque;
+    padding: 20px;
+    border-radius: 10px;
+    border-color: bisque;
+    cursor: pointer;
+    font-size: 25px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: auto;
+}
+
+.navbar a {
+    color:   rgb(250, 245, 175);
+}
+
+.navactive a {
+    color: rgb(116, 4, 21);
+}
+
+.section1 h1 {
+    color:   rgb(250, 245, 175);
+    font-size: 100px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title1 {
+    margin-bottom: -10px;
+}
+
+
+.topic1 p {
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    color:  rgb(250, 245, 175);
+}

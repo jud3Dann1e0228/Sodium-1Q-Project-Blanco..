@@ -1,0 +1,140 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 1px;
+    background-image: url(https://img.freepik.com/premium-photo/dark-abstract-minimal-soft-color-gradient-background_558873-75570.jpg?semt=ais_incoming&w=740&q=80);
+    background-repeat: no-repeat;
+    background-position: auto;
+    background-size: cover;
+    margin: 0px;
+}
+
+
+a {
+    color:black;
+    text-decoration: none;
+}
+
+.header {
+    background-color: rgb(235, 124, 152);
+    padding: 20px;
+    display: flex;
+}
+    
+.header img {
+    width: 100px;
+    height: 60px;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 60px;
+    font-size: 50px;
+        
+}
+
+.navbar a {
+    color: rgb(250, 245, 175);
+}
+
+.navactive a {
+    color: rgb(116, 4, 21);
+}
+
+
+.title1 {
+    margin-bottom: -10px;
+}
+
+
+.topic1 p {
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    color:rgb(250, 245, 175) ;
+}
+
+.topictitle1 {
+    font-weight: 600;
+    color:rgb(250, 245, 175)  ;
+    font-size: 45px;
+}
+
+.abouttitle1 {
+    font-weight: 600;
+    color:rgb(250, 245, 175)  ;
+    font-size: 45px;
+}
+
+
+.section1topic {
+       display: flex;
+       font-size: larger;
+       font-size: 25px;
+       color:rgb(250, 245, 175) ;
+
+}
+
+.section1topic img {
+       margin-right: 20px;
+       width: 800px;
+       height: 355px;
+       display: block;
+}
+
+.section2topic {
+    display: flex;
+    font-size: larger;
+    font-size: 25px;
+    color:rgb(250, 245, 175) ;
+}
+
+.container1 {
+    max-width: 800px;
+    margin: auto;
+}
+
+
+.emetitle1 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.essay1 {
+    font-size: 25px;
+    list-style: 1.6;
+    text-align: justify;
+
+}
+
+body {
+    padding: 30px;
+}
+
+.section2topic {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0px;
+    margin: auto;
+}
+
+.text-section {
+    flex: 1;
+}
+
+.emetitle2 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.section2topic img {
+    flex: 0;
+    display: flex;
+    max-width: 1000px;
+    width: 850px;
+    height: 345px;
+}

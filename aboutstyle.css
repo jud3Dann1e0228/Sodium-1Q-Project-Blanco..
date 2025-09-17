@@ -1,0 +1,64 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 1px;
+    background-image: url(https://img.freepik.com/premium-photo/dark-abstract-minimal-soft-color-gradient-background_558873-75570.jpg?semt=ais_incoming&w=740&q=80);
+    background-color: rgb(240, 102, 123);
+    background-repeat: no-repeat;
+    background-position: auto;
+    background-size: cover;
+}
+
+
+a {
+    color:black;
+    text-decoration: none;
+}
+
+.header {
+    background-color: rgb(235, 124, 152);
+    padding: 15px;
+    display: flex;
+}
+    
+.header img {
+    width: 100px;
+    height: 60px;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 60px;
+    font-size: 50px;
+        
+}
+
+.navbar a {
+    color: rgb(250, 245, 175);
+}
+
+.navactive a {
+    color: rgb(116, 4, 21);
+}
+
+.abouttitle1 {
+    font-weight: 600;
+    color: rgb(250,245,175);
+    font-size: 45px;
+
+}
+
+.intro1 {
+    font-size: 25px;
+    color: rgb(250, 245, 175);
+}
+
+.intro2 {
+    font-size: 25px;
+    color:rgb(250, 245, 175) ;
+}
+
+.hiii {
+    font-size: 28px;
+}
